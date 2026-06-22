@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/ggb/helpers.ts","./src/ggb/waitfor.ts","./src/sketches/registry.ts","./src/sketches/types.ts","./src/sketches/basic/triangle.sketch.ts","./src/sketches/middle-school/jiangjun-yinma.sketch.ts","./src/types/geogebra.d.ts","./src/app.vue","./src/components/helloworld.vue","./src/ggb/ggbapplet.vue"],"version":"5.9.3"}
